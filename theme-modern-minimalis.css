@@ -1,0 +1,227 @@
+/* Tema Modern Minimalis: putih, hitam, satu aksen sage. Tanpa ornamen adat. Dimuat setelah style.css */
+:root{--dock-r:0px;--ctl-r:0px;--bg:#ffffff;--alt:#f5f5f5;--ink:#161616;--muted:#6b6b6b;--dark:#161616;--accent:#161616;--line:rgba(22,22,22,.12)}
+
+body{background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;font-weight:300;line-height:1.85}
+.script{font-family:'Inter',sans-serif;font-weight:200;color:var(--ink);letter-spacing:.02em}
+.title,.name,.card h4,.countdown b,.timeline h4,.date,.guest,.rek,.wish b{font-family:'Inter',sans-serif;font-weight:300}
+.small,.salam,.origin,.motto{font-size:.68rem;letter-spacing:.35em;text-transform:uppercase;color:var(--muted)}
+
+/* sembunyikan ornamen */
+.cover::before,.cover::after,.alt::before,.alt::after{content:none}
+.flora,.cover .rafflesia,.hero .pinisi,.hero .rafflesia{display:none}
+
+/* tipografi */
+.title{font-size:.78rem;letter-spacing:.4em;text-transform:uppercase;color:var(--accent);font-weight:400;margin-bottom:2.5rem}
+.title::after{content:none}
+.section{padding:7rem 1.5rem;max-width:760px}
+.alt{max-width:none;background:var(--alt)}
+.intro{max-width:520px;margin-left:auto;margin-right:auto;color:#444}
+.quote{font-size:1.25rem;font-style:normal;font-weight:200;max-width:560px;margin-left:auto;margin-right:auto;line-height:1.9}
+
+/* tombol */
+.btn,.form .btn{background:var(--ink);border:1px solid var(--ink);color:#fff;border-radius:0;letter-spacing:.3em;font-size:.68rem;padding:1rem 2.4rem;font-weight:400}
+.btn:hover{background:transparent;color:var(--ink)}
+.music{background:var(--ink);border-radius:0;width:42px;height:42px;font-size:1rem;padding:0;box-shadow:none}
+
+/* cover: teks saja, sangat lega */
+.cover{background:linear-gradient(rgba(255,255,255,.9),rgba(255,255,255,.95)),var(--cover-img,none) center/cover,#fff;color:var(--ink)}
+.cover-inner{padding:2rem}
+.cover h1{font-size:3.4rem;font-weight:200;color:var(--ink);margin:1.4rem 0 3rem;letter-spacing:.03em}
+.cover .salam{color:var(--accent);margin-bottom:1rem}
+.cover .salam small{display:none}
+.guest{font-size:1.5rem;margin:.6rem 0 3rem}
+
+/* hero */
+.hero{background:linear-gradient(rgba(255,255,255,.7),rgba(255,255,255,.9)),var(--hero-img,none) center/cover;max-width:none}
+.big{font-size:4.6rem;font-weight:200;line-height:1.15}
+.date{font-size:.9rem;letter-spacing:.6em;margin-top:2rem;font-weight:300}
+
+/* mempelai */
+.couple{gap:3rem}
+.photo{width:240px;height:320px;border:none;border-radius:0;box-shadow:none;background-color:var(--alt)}
+.person h4{font-size:2.4rem;font-weight:200}
+.name{font-size:1rem;letter-spacing:.1em;margin-top:.4rem}
+.amp{font-size:2rem;color:var(--muted);font-weight:200}
+.origin{display:block;margin-bottom:.8rem;color:var(--accent)}
+
+/* countdown */
+.countdown{gap:2.2rem}
+.countdown div{background:transparent;box-shadow:none;border:none;border-radius:0;padding:0;min-width:56px}
+.countdown b{font-size:3.2rem;font-weight:200;color:var(--ink);line-height:1.1}
+.countdown span{color:var(--muted);letter-spacing:.3em;font-size:.6rem}
+
+/* kartu: garis tipis, tanpa bayangan */
+.card{background:transparent;border:1px solid var(--line);border-radius:0;box-shadow:none;padding:2.6rem 1.6rem}
+.alt .card{background:#fff}
+.card h4{font-size:1.4rem;margin-bottom:.8rem}
+.card p{color:#555}
+.card .origin{margin-bottom:1rem}
+.rek{font-size:1.4rem;letter-spacing:.1em;color:var(--ink)}
+.card .btn{padding:.7rem 1.6rem}
+
+/* timeline, galeri, form */
+.timeline{border-left:1px solid var(--line);padding-left:2rem}
+.timeline h4{font-size:1rem;letter-spacing:.1em;font-weight:400}
+.gallery{gap:.5rem}.gallery img,.gallery .ph{border-radius:0}
+.form input,.form select,.form textarea{border:none;border-bottom:1px solid var(--line);border-radius:0;background:transparent;padding:1rem .1rem}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-bottom-color:var(--ink)}
+.wish{background:#fff;border:1px solid var(--line);border-radius:0;box-shadow:none}
+.wish b{font-weight:400}
+.wish em{color:var(--accent)}
+.footer{padding-bottom:8rem}
+.motto{color:var(--accent);margin-bottom:.6rem}
+
+@media(max-width:480px){.cover h1{font-size:2.7rem}.big{font-size:3.1rem}.photo{width:200px;height:270px}.section{padding:5rem 1.2rem}}
+
+.person h4.fullname{font-family:'Inter',sans-serif;font-weight:300;font-size:1.35rem;letter-spacing:.06em;color:var(--ink)}
+
+/* identitas asal mempelai: garis warna tipis di atas foto + teks asal */
+.from-bengkulu .origin,.from-makassar .origin{color:var(--accent)}
+/* semua acara adat Makassar, lencana asal pada kartu acara tidak perlu */
+.card .origin{display:none}
+
+.countdown b{font-variant-numeric:tabular-nums}
+
+/* ===== Unsur Bengkulu & Makassar: ornamen garis tipis, hanya warna sage (palet tidak berubah) =====
+   Bengkulu: bunga Rafflesia.  Makassar: perahu Pinisi + corak kotak sarung (lipa' sabbe). */
+:root{
+  --raf:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23161616' stroke-width='1'><ellipse cx='12' cy='6.5' rx='3.8' ry='5'/><ellipse cx='12' cy='6.5' rx='3.8' ry='5' transform='rotate(72 12 12)'/><ellipse cx='12' cy='6.5' rx='3.8' ry='5' transform='rotate(144 12 12)'/><ellipse cx='12' cy='6.5' rx='3.8' ry='5' transform='rotate(216 12 12)'/><ellipse cx='12' cy='6.5' rx='3.8' ry='5' transform='rotate(288 12 12)'/><circle cx='12' cy='12' r='2.4'/></svg>");
+  --pin:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 24' fill='none' stroke='%23161616' stroke-width='1' stroke-linejoin='round'><path d='M7 16.6C15 17.8 27 17.4 35 15.2L37.6 12.6L36.8 17.2C35.4 19.6 33.8 21 31.6 21H12.4C9.6 21 8 19 7 16.6Z'/><path d='M7.6 16.2L1 13.6M15 17V2M25 16.8V1.2'/><path d='M15.6 4L22.6 6L23 15.4H15.6Z'/><path d='M25.6 3.2L33 5.6L33.6 14.8H25.6Z'/><path d='M14.6 2.6L1.6 13.8L14.6 12M14.6 4.6L4 14.8L14.6 13.2M14.6 6.6L6.4 15.7L14.6 14.4'/><path d='M25 1.2L28 2L25 2.8'/></svg>");
+  --tumpal:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 10'><path d='M0 10L8 1L16 10' fill='none' stroke='%23161616' stroke-width='1'/></svg>");
+  --check:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='36' height='36'><path d='M0 0H36M0 0V36' stroke='%23161616' stroke-opacity='.16'/><path d='M18 0V36M0 18H36' stroke='%23161616' stroke-opacity='.07'/></svg>");
+  --divider:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 24' fill='none' stroke='%23161616' stroke-width='1' stroke-linejoin='round'><path d='M0 12H60M186 12H240'/><g transform='translate(66 0)'><ellipse cx='12' cy='6.5' rx='3.8' ry='5'/><ellipse cx='12' cy='6.5' rx='3.8' ry='5' transform='rotate(72 12 12)'/><ellipse cx='12' cy='6.5' rx='3.8' ry='5' transform='rotate(144 12 12)'/><ellipse cx='12' cy='6.5' rx='3.8' ry='5' transform='rotate(216 12 12)'/><ellipse cx='12' cy='6.5' rx='3.8' ry='5' transform='rotate(288 12 12)'/><circle cx='12' cy='12' r='2.4'/></g><path d='M120 8L124 12L120 16L116 12Z'/><g transform='translate(142 0)'><path d='M7 16.6C15 17.8 27 17.4 35 15.2L37.6 12.6L36.8 17.2C35.4 19.6 33.8 21 31.6 21H12.4C9.6 21 8 19 7 16.6Z'/><path d='M7.6 16.2L1 13.6M15 17V2M25 16.8V1.2'/><path d='M15.6 4L22.6 6L23 15.4H15.6Z'/><path d='M25.6 3.2L33 5.6L33.6 14.8H25.6Z'/><path d='M14.6 2.6L1.6 13.8L14.6 12M14.6 4.6L4 14.8L14.6 13.2M14.6 6.6L6.4 15.7L14.6 14.4'/><path d='M25 1.2L28 2L25 2.8'/></g></svg>");
+}
+
+/* pembatas di bawah judul section: Rafflesia - ketupat - Pinisi */
+.title::after{content:"";display:block;width:200px;height:24px;margin:1.2rem auto 0;background:var(--divider) center/contain no-repeat}
+
+/* cover: Rafflesia garis tipis + pita segitiga atas dan bawah */
+.cover .rafflesia{display:block;width:40px;margin:0 auto 1.4rem}
+.rafflesia *{fill:none!important;stroke:#161616!important;stroke-width:1.6!important}
+.rafflesia g+g{display:none}
+.cover::before,.cover::after{content:"";position:absolute;left:0;right:0;height:10px;background:var(--tumpal) repeat-x center/16px 10px}
+.cover::before{top:0}.cover::after{bottom:0;transform:scaleY(-1)}
+
+/* hero: Rafflesia (Bengkulu) dan Pinisi (Makassar) berdampingan */
+.hero .flora{display:flex;align-items:center;justify-content:center;gap:1.6rem;margin-top:3rem}
+.hero .rafflesia{display:block;width:30px}
+.hero .pinisi{display:block;width:96px;fill:none;stroke:#161616;stroke-width:3;margin:0;color:#161616;opacity:1}
+.hero .pinisi path{stroke:#161616;fill:none}
+.hero .pinisi rect{fill:#161616;stroke:none}
+
+/* label asal mempelai membawa ikonnya */
+.from-bengkulu .origin::before,.from-makassar .origin::before{content:"";display:inline-block;vertical-align:-4px;margin-right:.7rem;background-repeat:no-repeat;background-position:center;background-size:contain}
+.from-bengkulu .origin::before{width:18px;height:18px;background-image:var(--raf)}
+.from-makassar .origin::before{width:28px;height:17px;background-image:var(--pin)}
+
+/* corak kotak sarung Makassar sangat samar di section berlatar abu */
+.alt{background-image:var(--check)}
+
+/* pita segitiga di atas kartu dan di atas penutup */
+.card::before{content:"";display:block;height:10px;margin:-2.6rem -1.6rem 1.8rem;background:var(--tumpal) repeat-x center/16px 10px;opacity:.8}
+.footer::before{content:"";display:block;width:100%;height:10px;margin-bottom:2.5rem;background:var(--tumpal) repeat-x center/16px 10px}
+
+/* peta Indonesia hitam-putih: Bengkulu dan Makassar dilingkari */
+.origin-map{width:100%;max-width:760px;margin:0 auto}
+.origin-map img{display:block;width:100%;height:auto;background:#fff;padding:1.2rem .6rem;border:1px solid var(--line)}
+.origin-map figcaption{margin-top:1.2rem}
+
+/* ayat kedua */
+.quote.q2{margin-top:2.6rem;padding-top:2.6rem;border-top:1px solid var(--line)}
+
+/* nilai dari dua daerah */
+.origin-map+.values{margin-top:3rem}
+.values{display:grid;grid-template-columns:1fr 1fr;gap:2rem;width:100%;max-width:760px;text-align:center}
+.val .origin{margin-bottom:1.2rem}
+.val-bengkulu .origin::before,.val-makassar .origin::before{content:"";display:inline-block;vertical-align:-4px;margin-right:.7rem;background-repeat:no-repeat;background-position:center;background-size:contain}
+.val-bengkulu .origin::before{width:18px;height:18px;background-image:var(--raf)}
+.val-makassar .origin::before{width:28px;height:17px;background-image:var(--pin)}
+.val-item{margin-bottom:1.1rem}
+.val-item h4{font-weight:400;font-size:1.05rem;letter-spacing:.06em;color:var(--ink)}
+.val-item p{font-size:.85rem;color:var(--muted)}
+@media(max-width:560px){.values{grid-template-columns:1fr}}
+
+/* doa penutup */
+.doa{max-width:520px;margin:0 auto 3rem}
+.doa-ar{font-family:'Amiri','Noto Naskh Arabic',serif;font-size:1.9rem;line-height:2.1;color:var(--ink)}
+.doa-latin{font-style:italic;font-size:.9rem;color:#555;margin-top:.8rem}
+.doa-id{font-size:.85rem;color:var(--muted);margin-top:.4rem}
+
+/* hitam-putih penuh: status form juga tanpa warna */
+.form-note.ok,.form-note.err{color:var(--ink)}
+.form-note.err{text-decoration:underline}
+.form input:user-invalid,.form textarea:user-invalid{border-bottom-color:var(--ink);border-bottom-width:2px}
+
+/* Kisah Kita bertanggal */
+.timeline .when{display:block;font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin-bottom:.2rem}
+#guestNote{margin:-2rem 0 2.6rem}
+
+.gallery .g-item{border-radius:0}
+
+/* foto kedua mempelai sejajar walau panjang nama berbeda */
+.couple{align-items:flex-start}
+.couple .amp{align-self:center}
+.photo{margin-bottom:1.6rem}
+
+.guest-apology{margin-top:-2.2rem;margin-bottom:2.8rem;font-style:normal;font-size:.72rem;color:var(--muted);opacity:1}
+
+/* warna teks tombol & ikon mengikuti latar (agar dark mode benar) */
+.btn,.form .btn{color:var(--bg)}
+.music{color:var(--bg)}
+.wish .av{color:var(--bg)}
+.toast{background:var(--ink);color:var(--bg)}
+.slide-knob{background:var(--ink);color:var(--bg)}
+.rafflesia *{stroke:var(--ink)!important}
+.hero .pinisi,.hero .pinisi path{stroke:var(--ink);color:var(--ink)}
+.hero .pinisi rect{fill:var(--ink)}
+
+/* ================= DARK MODE otomatis (mengikuti pengaturan HP/komputer tamu) ================= */
+@media (prefers-color-scheme: dark){
+  :root{--bg:#111111;--alt:#191919;--ink:#ededed;--muted:#a3a3a3;--dark:#ededed;--accent:#ededed;--line:rgba(255,255,255,.16);
+    --check:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='36' height='36'><path d='M0 0H36M0 0V36' stroke='%23ffffff' stroke-opacity='.08'/><path d='M18 0V36M0 18H36' stroke='%23ffffff' stroke-opacity='.04'/></svg>")}
+  .cover{background:linear-gradient(rgba(17,17,17,.9),rgba(17,17,17,.95)),var(--cover-img,none) center/cover,#111}
+  .hero{background:linear-gradient(rgba(17,17,17,.7),rgba(17,17,17,.9)),var(--hero-img,none) center/cover}
+  .intro,.card p,.doa-latin{color:#c4c4c4}
+  .alt .card,.wish,.choices span{background:var(--alt)}
+  .form .choices input:checked+span{background:var(--ink);color:var(--bg)}
+  .slide{background:rgba(255,255,255,.04)}
+  .slide::before{background:rgba(255,255,255,.08)}
+  .dock{background:rgba(24,24,24,.88)}
+  .dock a{color:#8f8f8f}
+  .dock a.on{background:rgba(255,255,255,.1)}
+  /* ornamen garis (gambar SVG hitam) dibalik jadi putih */
+  .title::after,.cover::before,.cover::after,.card::before,.footer::before,.val .origin::before{filter:invert(1)}
+  /* peta tetap hitam-putih di atas kartu terang, sedikit diredupkan */
+  .origin-map img{filter:brightness(.92)}
+  .g-item,.photo{background-color:var(--alt)}
+}
+.form .btn:hover{color:var(--ink)}
+
+/* ===== Rafflesia versi baru: kelopak lebar berbintik + cakram bercincin (menimpa --raf dan --divider di atas) ===== */
+:root{
+  --raf:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23161616' stroke='%23161616' stroke-width='.8'><defs><g id='p'><path fill='none' d='M8.94 7.79C6.8 6.8 6.6 3.2 8.9 2.4C10 1.4 11.2 1.9 12 1C12.8 1.9 14 1.4 15.1 2.4C17.4 3.2 17.2 6.8 15.06 7.79'/><g stroke='none'><circle cx='12.5' cy='3.6' r='.8'/><circle cx='10.3' cy='5.3' r='.6'/><circle cx='14' cy='5.6' r='.5'/></g></g></defs><use href='%23p'/><use href='%23p' transform='rotate(72 12 12)'/><use href='%23p' transform='rotate(144 12 12)'/><use href='%23p' transform='rotate(216 12 12)'/><use href='%23p' transform='rotate(288 12 12)'/><circle cx='12' cy='12' r='5.2' fill='none'/><circle cx='12' cy='12' r='3' fill='none'/><g stroke='none'><circle cx='12' cy='10.4' r='.4'/><circle cx='13.5' cy='11.5' r='.4'/><circle cx='12.9' cy='13.3' r='.4'/><circle cx='11.1' cy='13.3' r='.4'/><circle cx='10.5' cy='11.5' r='.4'/></g></svg>");
+  --divider:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 24' fill='none' stroke='%23161616' stroke-width='1' stroke-linejoin='round'><defs><g id='p'><path d='M8.94 7.79C6.8 6.8 6.6 3.2 8.9 2.4C10 1.4 11.2 1.9 12 1C12.8 1.9 14 1.4 15.1 2.4C17.4 3.2 17.2 6.8 15.06 7.79'/><g fill='%23161616' stroke='none'><circle cx='12.5' cy='3.6' r='.8'/><circle cx='10.3' cy='5.3' r='.6'/><circle cx='14' cy='5.6' r='.5'/></g></g></defs><path d='M0 12H60M186 12H240'/><g transform='translate(66 0)'><use href='%23p'/><use href='%23p' transform='rotate(72 12 12)'/><use href='%23p' transform='rotate(144 12 12)'/><use href='%23p' transform='rotate(216 12 12)'/><use href='%23p' transform='rotate(288 12 12)'/><circle cx='12' cy='12' r='5.2'/><circle cx='12' cy='12' r='3'/><g fill='%23161616' stroke='none'><circle cx='12' cy='10.4' r='.4'/><circle cx='13.5' cy='11.5' r='.4'/><circle cx='12.9' cy='13.3' r='.4'/><circle cx='11.1' cy='13.3' r='.4'/><circle cx='10.5' cy='11.5' r='.4'/></g></g><path d='M120 8L124 12L120 16L116 12Z'/><g transform='translate(142 0)'><path d='M7 16.6C15 17.8 27 17.4 35 15.2L37.6 12.6L36.8 17.2C35.4 19.6 33.8 21 31.6 21H12.4C9.6 21 8 19 7 16.6Z'/><path d='M7.6 16.2L1 13.6M15 17V2M25 16.8V1.2'/><path d='M15.6 4L22.6 6L23 15.4H15.6Z'/><path d='M25.6 3.2L33 5.6L33.6 14.8H25.6Z'/><path d='M14.6 2.6L1.6 13.8L14.6 12M14.6 4.6L4 14.8L14.6 13.2M14.6 6.6L6.4 15.7L14.6 14.4'/><path d='M25 1.2L28 2L25 2.8'/></g></svg>");
+}
+.hero .raf{display:block;width:40px;height:40px;color:var(--ink)}
+/* ikon di label nilai sedikit lebih besar agar detail bintiknya terlihat */
+.val-bengkulu .origin::before{width:22px;height:22px;vertical-align:-6px}
+.hero .boat{display:block;width:96px;height:60px;color:var(--ink)}
+
+/* ===== Kontras tebal-tipis (hapus seluruh blok ini untuk kembali ke tampilan tipis) ===== */
+/* nama pasangan tebal, tanda & tipis */
+.script{font-weight:600;letter-spacing:-.01em}
+.amp-i{font-style:normal;font-weight:200;opacity:.55}
+/* judul section tebal */
+.title{font-weight:600;color:var(--ink)}
+/* angka dan informasi penting */
+.countdown b{font-weight:600}
+.date{font-weight:600}
+.person h4.fullname{font-weight:600;letter-spacing:.02em}
+.card h4{font-weight:600}
+.rek{font-weight:600}
+.timeline h4{font-weight:600}
+.wish b{font-weight:600}
+.btn,.form .btn{font-weight:600}
+/* teks pendukung tetap tipis supaya kontrasnya terasa */
+.quote{font-weight:300}
+.couple .amp{font-weight:200}

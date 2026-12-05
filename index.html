@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Pernikahan Dicky &amp; Nada</title>
+<meta name="description" content="Undangan pernikahan Dicky &amp; Nada, Sabtu 27 November 2027, Makassar.">
+<meta name="theme-color" content="#ffffff">
+
+<!-- Pratinjau saat link dibagikan (WhatsApp, Instagram, dll). WhatsApp tidak menjalankan JavaScript,
+     jadi teks di sini ditulis manual. Ganti juga kalau nama/tanggal berubah. -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pernikahan Dicky &amp; Nada">
+<meta property="og:description" content="Sabtu, 27 November 2027 · Makassar. Kami mengundang Anda untuk hadir dan memberikan doa restu.">
+<!-- Gambar pratinjau WAJIB alamat lengkap (https://...). Aktifkan setelah undangan online, ganti DOMAIN-ANDA:
+<meta property="og:image" content="https://DOMAIN-ANDA/img/foto-kita.jpeg">
+<meta property="og:url" content="https://DOMAIN-ANDA/">
+-->
+
+<!-- ikon tab: monogram D & N -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23fff' stroke='%23161616' stroke-width='2'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Arial,sans-serif' font-size='22' fill='%23161616'%3ED%26amp;N%3C/text%3E%3C/svg%3E">
+
+<!-- font: Inter (teks), Cormorant Garamond (ayat), Amiri (doa Arab). Semua lisensi OFL. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;600&family=Cormorant+Garamond:wght@400&family=Amiri:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="theme-modern-minimalis.css">
+</head>
+<body class="locked">
+
+<!-- LAYAR PEMBUKA (muncul sebentar selama halaman dimuat) -->
+<div class="loader" id="loader" aria-hidden="true"><span class="mono"></span></div>
+
+<!-- COVER -->
+<section id="cover" class="cover">
+  <div class="cover-inner">
+    <span class="mono" aria-hidden="true"></span>
+    <p class="salam">SALAMA'KI<small>SELAMAT DATANG</small></p>
+    <h1 class="script" data-bind="couple"></h1>
+    <p class="small">Kepada Yth.</p>
+    <h2 id="guest" class="guest">Tamu Undangan</h2>
+    <p class="small" id="guestNote" hidden></p>
+    <p class="guest-apology" id="guestApology" data-bind="guestApology" hidden></p>
+    <div class="slide" id="slide" role="button" tabindex="0" aria-label="Buka undangan (ketuk atau geser)">
+      <span class="slide-label">Buka Undangan</span>
+      <span class="slide-knob" id="knob" aria-hidden="true">→</span>
+    </div>
+  </div>
+</section>
+
+<main id="main" hidden>
+
+  <!-- HERO -->
+  <section class="hero section" id="sec-home">
+    <p class="small">Pernikahan</p>
+    <h1 class="script big" data-bind="couple"></h1>
+    <p class="date" data-bind="dateShort"></p>
+    <div class="flora">
+    <!-- Rafflesia: 5 kelopak lebar berbintik + cakram tengah bercincin -->
+    <svg class="raf" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width=".8" aria-hidden="true">
+      <defs>
+        <g id="rafPetal">
+          <path fill="none" d="M8.94 7.79C6.8 6.8 6.6 3.2 8.9 2.4C10 1.4 11.2 1.9 12 1C12.8 1.9 14 1.4 15.1 2.4C17.4 3.2 17.2 6.8 15.06 7.79"/>
+          <g stroke="none"><circle cx="12.5" cy="3.6" r=".8"/><circle cx="10.3" cy="5.3" r=".6"/><circle cx="14" cy="5.6" r=".5"/></g>
+        </g>
+      </defs>
+      <use href="#rafPetal"/>
+      <use href="#rafPetal" transform="rotate(72 12 12)"/>
+      <use href="#rafPetal" transform="rotate(144 12 12)"/>
+      <use href="#rafPetal" transform="rotate(216 12 12)"/>
+      <use href="#rafPetal" transform="rotate(288 12 12)"/>
+      <circle cx="12" cy="12" r="5.2" fill="none"/>
+      <circle cx="12" cy="12" r="3" fill="none"/>
+      <g stroke="none"><circle cx="12" cy="10.4" r=".4"/><circle cx="13.5" cy="11.5" r=".4"/><circle cx="12.9" cy="13.3" r=".4"/><circle cx="11.1" cy="13.3" r=".4"/><circle cx="10.5" cy="11.5" r=".4"/></g>
+    </svg>
+    <!-- Pinisi: 2 tiang, layar trapesium, 3 layar haluan pada cucur, buritan tinggi -->
+    <svg class="boat" viewBox="0 0 40 25" fill="none" stroke="currentColor" stroke-width=".7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+      <path d="M7 16.6C15 17.8 27 17.4 35 15.2L37.6 12.6L36.8 17.2C35.4 19.6 33.8 21 31.6 21H12.4C9.6 21 8 19 7 16.6Z"/>
+      <path d="M7.6 16.2L1 13.6M15 17V2M25 16.8V1.2"/>
+      <path d="M15.6 4L22.6 6L23 15.4H15.6Z"/>
+      <path d="M25.6 3.2L33 5.6L33.6 14.8H25.6Z"/>
+      <path d="M14.6 2.6L1.6 13.8L14.6 12M14.6 4.6L4 14.8L14.6 13.2M14.6 6.6L6.4 15.7L14.6 14.4"/>
+      <path d="M25 1.2L28 2L25 2.8"/>
+      <path d="M4 23.6q2.5-1.1 5 0t5 0t5 0t5 0t5 0t5 0t5 0" stroke-width=".5"/>
+    </svg>
+    </div>
+    <!-- countdown (digabung ke hero) -->
+    <div class="countdown" id="countdown" aria-label="Hitung mundur hari pernikahan">
+      <div><b id="cd-d">0</b><span>Hari</span></div>
+      <div><b id="cd-h">0</b><span>Jam</span></div>
+      <div><b id="cd-m">0</b><span>Menit</span></div>
+      <div><b id="cd-s">0</b><span>Detik</span></div>
+    </div>
+    <a id="calBtn" class="btn" target="_blank" rel="noopener">Simpan ke Kalender</a>
+  </section>
+
+  <!-- QUOTE -->
+  <section class="section alt reveal">
+    <h3 class="title">Bismillah</h3>
+    <p class="quote" data-bind="quote"></p>
+    <p class="small" data-bind="quoteSrc"></p>
+    <p class="quote q2" data-bind="quote2"></p>
+    <p class="small" data-bind="quote2Src"></p>
+  </section>
+
+  <!-- COUPLE -->
+  <section class="section reveal" id="sec-couple">
+    <h3 class="title">Mempelai</h3>
+    <p class="intro">Assalamualaikum Wr. Wb.<br>Dengan memohon Rahmat &amp; Ridho Allah SWT, kami bermaksud mengundang Bapak/Ibu/Saudara/i untuk menghadiri acara pernikahan kami:</p>
+    <div class="couple">
+      <div class="person from-bengkulu">
+        <div class="photo" id="groomPhoto"></div>
+        <h4 class="fullname" data-bind="groomFull"></h4>
+        <p class="small" data-bind="groomParents"></p>
+      </div>
+      <div class="amp script">&amp;</div>
+      <div class="person from-makassar">
+        <div class="photo" id="bridePhoto"></div>
+        <h4 class="fullname" data-bind="brideFull"></h4>
+        <p class="small" data-bind="brideParents"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DUA DAERAH -->
+  <section class="section alt reveal" id="sec-origin">
+    <h3 class="title">Dua Daerah, Satu Cerita</h3>
+    <p class="intro" data-bind="regionIntro"></p>
+    <figure class="origin-map">
+      <img src="img/peta-indonesia.svg" alt="Peta Indonesia dengan Bengkulu dan Makassar dilingkari, bertemu di Jakarta" loading="lazy">
+    </figure>
+  </section>
+
+  <!-- EVENTS -->
+  <section class="section reveal" id="sec-events">
+    <h3 class="title">Acara</h3>
+    <div class="cards" id="events"></div>
+  </section>
+
+  <!-- STORY -->
+  <section class="section alt reveal">
+    <h3 class="title">Kisah Kita</h3>
+    <p class="quote" data-bind="storyTagline"></p>
+    <div class="timeline" id="story"></div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="section reveal" id="sec-gallery">
+    <h3 class="title">Galeri</h3>
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+  <!-- GIFT -->
+  <section class="section alt reveal" id="sec-gift">
+    <h3 class="title">Tanda Kasih</h3>
+    <p class="intro" data-bind="giftText"></p>
+    <div class="cards" id="gifts"></div>
+  </section>
+
+  <!-- RSVP -->
+  <section class="section reveal" id="sec-rsvp">
+    <h3 class="title">Konfirmasi Kehadiran</h3>
+    <p class="intro">Mohon konfirmasi kehadiran Anda melalui form berikut:</p>
+    <form id="rsvpForm" class="form">
+      <label class="fld"><span>Nama</span><input name="name" placeholder="Nama Anda" autocomplete="name" required maxlength="60"></label>
+      <fieldset class="choices" aria-label="Konfirmasi kehadiran">
+        <legend>Konfirmasi kehadiran</legend>
+        <label><input type="radio" name="attend" value="Hadir" required><span>Hadir</span></label>
+        <label><input type="radio" name="attend" value="Tidak Hadir"><span>Tidak Hadir</span></label>
+        <label><input type="radio" name="attend" value="Masih Ragu"><span>Masih Ragu</span></label>
+      </fieldset>
+      <label class="fld"><span>Jumlah tamu</span>
+        <div class="stepper">
+          <button type="button" data-step="-1" aria-label="Kurangi">−</button>
+          <input name="count" type="number" min="1" max="10" value="1" inputmode="numeric" aria-label="Jumlah tamu">
+          <button type="button" data-step="1" aria-label="Tambah">+</button>
+        </div>
+      </label>
+      <label class="fld"><span>Ucapan &amp; doa</span><textarea name="msg" rows="3" placeholder="Tulis ucapan untuk kedua mempelai" maxlength="300"></textarea><small class="counter">0/300</small></label>
+      <button class="btn" type="submit">Kirim</button>
+      <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+    </form>
+    <p class="intro" id="guestOnly" hidden>Maaf, khusus tamu undangan.</p>
+    <!-- ucapan (digabung dengan RSVP) -->
+    <h4 class="small wishes-title">Ucapan &amp; Doa</h4>
+    <div id="wishes" class="wishes"></div>
+  </section>
+
+  <!-- TURUT MENGUNDANG (tertutup, dibuka lewat tombol) -->
+  <section class="section reveal" id="sec-turut">
+    <h3 class="title">Turut Mengundang</h3>
+    <div class="turut">
+      <ul id="turutList"></ul>
+    </div>
+  </section>
+
+  <footer class="section footer">
+    <div class="doa">
+      <p class="doa-ar" lang="ar" dir="rtl" data-bind="prayerAr"></p>
+      <p class="doa-latin" data-bind="prayerLatin"></p>
+      <p class="doa-id" data-bind="prayerId"></p>
+    </div>
+    <p class="intro" data-bind="closing"></p>
+    <span class="mono" aria-hidden="true"></span>
+    <h3 class="script big" data-bind="couple"></h3>
+    <button class="btn btn-line" id="shareBtn" type="button">Bagikan Undangan</button>
+  </footer>
+</main>
+
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<nav class="dock" id="dock" aria-label="Navigasi undangan" hidden>
+  <a href="#sec-home" data-sec="sec-home"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10"/></svg><span>Beranda</span></a>
+  <a href="#sec-couple" data-sec="sec-couple"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><circle cx="16" cy="9" r="2.6"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M15 14c3 0 6 1.8 6 5"/></svg><span>Mempelai</span></a>
+  <a href="#sec-events" data-sec="sec-events"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Acara</span></a>
+  <a href="#sec-gallery" data-sec="sec-gallery"><svg viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><circle cx="9" cy="10" r="1.8"/><path d="M4 18l5-4.5 4 3 3-2.5 4.5 4"/></svg><span>Galeri</span></a>
+  <a href="#sec-gift" data-sec="sec-gift"><svg viewBox="0 0 24 24"><rect x="3.5" y="9" width="17" height="11" rx="1.5"/><path d="M12 9v11M3.5 13h17M12 9c-2-4-6-3-5 0M12 9c2-4 6-3 5 0"/></svg><span>Kado</span></a>
+  <a href="#sec-rsvp" data-sec="sec-rsvp"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg><span>RSVP</span></a>
+</nav>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Galeri foto">
+  <button class="lb-close" aria-label="Tutup">×</button>
+  <button class="lb-nav lb-prev" aria-label="Sebelumnya">‹</button>
+  <div id="lbImg" class="lb-frame" role="img"></div>
+  <button class="lb-nav lb-next" aria-label="Berikutnya">›</button>
+</div>
+
+<button id="musicBtn" class="music" hidden title="Putar/jeda musik" aria-label="Putar atau jeda musik">♪</button>
+<audio id="bgm" loop></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
