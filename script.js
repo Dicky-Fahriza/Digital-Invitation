@@ -10,7 +10,7 @@ const CONFIG = {
   bridePhoto: "img/foto-nada.jpeg",
   coverImage: "",   // contoh: "img/cover.jpg"
   heroImage: "",
-  music: "audio/Shane Filan - Beautiful In White (Official Video).mp3",
+  music: "audio/beautiful-in-white.mp3", // nama file tanpa spasi/kurung agar aman di hosting
   musicTitle: "Beautiful In White · Shane Filan", // tampil sebentar saat lagu mulai ("" untuk mematikan)
   weddingDate: "2027-11-27T11:00:00+08:00", // WITA, disamakan dengan jam acara pertama (target countdown & kalender)
   quote: "“Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan dari jenismu sendiri, supaya kamu merasa tenteram kepadanya, dan dijadikan-Nya di antaramu rasa kasih dan sayang.”",
