@@ -225,3 +225,9 @@ body{background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;font-w
 /* teks pendukung tetap tipis supaya kontrasnya terasa */
 .quote{font-weight:300}
 .couple .amp{font-weight:200}
+
+/* layar kecil: mempelai bertumpuk ke bawah, tanda & disembunyikan */
+@media (max-width:720px){
+  .couple .amp{display:none}
+  .couple .person{flex-basis:100%}
+}
